@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <form name="myform" onsubmit="validate();">
+            Name: <input type="text" name="name" />'
+            Age: <input id="id1" type="number" min="18">
+            <input type="submit" valiue="login" />
+            <p id="message"></p>
+        </form>
+    </body>
+    <script>
+        function validate() {
+            var age = document.getElementById("id1").value;
+            if (age < 18) {
+                document.getElementById("message").innerHTML = "Age must be at least 18.";
+                return false; // Prevent form submission
+            }
+            document.getElementById("message").innerHTML = "Form submitted successfully.";
+            return true; // Allow form submission
+        }
+    </script>
+</html>
